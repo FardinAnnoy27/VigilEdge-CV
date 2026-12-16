@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.onnx
+dataset/
+runs/
+.env
+*.mp4
+*.avi
+*.mov
+.streamlit/secrets.toml
